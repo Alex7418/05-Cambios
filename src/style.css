@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #006400;
+  font-family: Arial, sans-serif;
+}
+
+.contenedor-juego {
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  background: #006400;
+  box-shadow: 0 4px 10px rgb(0, 0, 0);
+}
+
+#carta {
+  width: 150px;
+  height: auto;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
